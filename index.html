@@ -325,7 +325,7 @@ footer{margin-top:56px;color:var(--muted);font-size:13.5px;max-width:70ch}
   .totals div{padding:12px 10px 12px 0}
   .totals b{font-size:21px}
   .ck label{padding:12px 0}
-  .bnav{display:grid;grid-template-columns:repeat(5,1fr);position:fixed;left:0;right:0;bottom:0;z-index:20;background:var(--surface);border-top:1px solid var(--rule);padding:0 0 env(safe-area-inset-bottom,0px)}
+  .bnav{display:grid;grid-template-columns:repeat(4,1fr);position:fixed;left:0;right:0;bottom:0;z-index:20;background:var(--surface);border-top:1px solid var(--rule);padding:0 0 env(safe-area-inset-bottom,0px)}
   .bnav a{display:flex;flex-direction:column;align-items:center;gap:2px;padding:8px 2px 7px;color:var(--muted);text-decoration:none;font-size:12px;line-height:1.3}
   .bnav svg{width:22px;height:22px}
   .bnav a[aria-current="true"]{color:var(--ink);font-weight:600}
@@ -390,8 +390,8 @@ footer{margin-top:56px;color:var(--muted);font-size:13.5px;max-width:70ch}
       <li><b>25 ธ.ค. 08:05</b><span>รถรับส่ง Route 2 รอบแรกไป Tung Chung ถ้าไม่ทัน นั่งแท็กซี่จากโรงแรมไปสถานี MTR Tung Chung แทน</span></li>
       <li><b>25 ธ.ค. ราว 21:50</b><span>รถรับส่งโรงแรมออกจากดิสนีย์ 50 นาทีหลังโชว์ Momentous เริ่ม รถไม่รอใคร ถ้าตกรถนั่งแท็กซี่กลับ</span></li>
       <li><b>26 ธ.ค. 08:05</b><span>รถรับส่ง Route 2 ไป Tung Chung ถ้าพลาด ขึ้น Route 1 รอบ 08:30 ไปสนามบินแล้วต่อ Airport Express</span></li>
-      <li><b>26 ธ.ค. 15:00</b><span>ขึ้นบัสออกจาก Repulse Bay ไม่เกินเวลานี้ ไม่งั้นอาจไปไม่ทันวัดแชกงหมิวปิด 18:00</span></li>
-      <li><b>26 ธ.ค. 17:00</b><span>ออกจากวัดแชกงหมิวไม่เกินเวลานี้ เพื่อให้ทันวัดเจ้าแม่ทับทิมปิด 18:00</span></li>
+      <li><b>26 ธ.ค. 15:00</b><span>ขึ้นบัสออกจาก Repulse Bay ไม่เกินเวลานี้ ไม่งั้นอาจไหว้ไม่ทันอีก 2 วัด</span></li>
+      <li><b>26 ธ.ค. 17:00</b><span>ออกจากวัดเจ้าแม่กวนอิมฮ่องฮำไม่เกินเวลานี้ เพื่อให้ทันวัดแชกงหมิวปิด 18:00</span></li>
       <li><b>27 ธ.ค. 15:30</b><span>ออกจาก Causeway Bay กลับโรงแรม เพื่อรับกระเป๋าทัน 16:00</span></li>
       <li><b>27 ธ.ค. 16:30</b><span>ออกจากโรงแรมพร้อมกระเป๋าไป Kowloon Station ไม่เกินเวลานี้</span></li>
       <li><b>27 ธ.ค. 18:00</b><span>ต้องถึงสนามบิน ตามแผนเราถึงราว 17:20</span></li>
@@ -602,19 +602,19 @@ const DAYS = [
     txt:'อยู่ปลายหาดฝั่งตะวันออกเฉียงใต้ เปิด 07:00–17:00 มีรูปปั้นเจ้าแม่กวนอิมกับเจ้าแม่ทับทิม และสะพานต่ออายุ เดินข้ามด้วยกันนะ'},
    {id:'d17', t:'14:20', kind:'deadline', title:'ขึ้นบัสกลับ Admiralty', route:[['bus','Citybus 6 / 6X / 260']],
     txt:'ขึ้นที่ป้าย Repulse Bay Beach ฝั่งขาเข้าเมือง ลงที่ Admiralty ใช้เวลาราว 30 นาที',
-    warn:'ขึ้นบัสไม่เกิน 15:00 นะ ไม่งั้นอาจไปไม่ทันวัดแชกงหมิวปิด 18:00'},
-   {id:'c13', t:'14:55', e:'15:30', kind:'move', title:'MTR Admiralty ไป Che Kung Temple', route:[['erl','East Rail Line'],['tml','Tuen Ma Line']], zh:'車公廟站',
-    txt:'สายฟ้าอ่อน East Rail จาก Admiralty ไป Tai Wai ไม่ต้องเปลี่ยน แล้วต่อสายน้ำตาล Tuen Ma 1 ป้ายไป Che Kung Temple<br>ลงสถานี Che Kung Temple แทน Tai Wai เพราะเดินถึงวัดใกล้กว่ามาก'},
-   {id:'c16', t:'15:30', e:'16:15', kind:'temple', req:true, title:'วัดแชกงหมิว', place:'Che Kung Temple, Sha Tin', zh:'車公廟', map:'Che Kung Temple Sha Tin',
+    warn:'ขึ้นบัสไม่เกิน 15:00 นะ ไม่งั้นอาจไหว้ไม่ทันอีก 2 วัด'},
+   {id:'c13', t:'14:55', e:'15:25', kind:'move', title:'MTR Admiralty ไป Ho Man Tin', route:[['erl','East Rail Line'],['tml','Tuen Ma Line']], zh:'何文田站',
+    txt:'สายฟ้าอ่อน East Rail จาก Admiralty ไป Hung Hom แล้วเปลี่ยนเป็นสายน้ำตาล Tuen Ma 1 ป้ายไป Ho Man Tin<br>ออกทางออก B1 ขึ้นสะพานลอยไปถนน Wuhu แล้วเดินตามถนน Kun Yam ไปวัดราว 10 นาที'},
+   {id:'c14', t:'15:25', e:'16:00', kind:'temple', req:true, title:'วัดเจ้าแม่กวนอิมฮ่องฮำ', place:'Kwun Yum Temple, Station Lane, Hung Hom', zh:'紅磡觀音廟', map:'Kwun Yum Temple Station Lane Hung Hom',
+    txt:'วัดเปิด 08:00–17:45 สร้างตั้งแต่ปี 1873 เป็นวัดเจ้าแม่กวนอิมที่ดังที่สุดแห่งหนึ่งในฮ่องกง',
+    warn:'ควรออกจากวัดนี้ไม่เกิน 17:00 เพื่อให้ทันวัดแชกงหมิวปิด 18:00'},
+   {id:'c17', t:'16:00', e:'16:40', kind:'move', title:'MTR Ho Man Tin ไป Che Kung Temple', route:[['tml','Tuen Ma Line']], zh:'車公廟站',
+    txt:'เดินกลับสถานี Ho Man Tin ราว 10 นาที นั่งสายน้ำตาล Tuen Ma สายเดียวไป Che Kung Temple ราว 20 นาที<br>ลงสถานี Che Kung Temple แทน Tai Wai เพราะเดินถึงวัดใกล้กว่ามาก'},
+   {id:'c16', t:'16:40', e:'17:20', kind:'temple', req:true, title:'วัดแชกงหมิว', place:'Che Kung Temple, Sha Tin', zh:'車公廟', map:'Che Kung Temple Sha Tin',
     txt:'เดินจากสถานีราว 5 นาที วัดเปิด 07:00–18:00 ไฮไลต์คือหมุนกังหันทองแดงเสริมดวงแล้วตีกลอง หมุนด้วยกันให้ปีหน้าปังทั้งคู่'},
-   {id:'c17', t:'16:15', e:'16:45', kind:'move', title:'MTR Che Kung Temple ไป Yau Ma Tei', route:[['tml','Tuen Ma Line'],['ktl','Kwun Tong Line']], zh:'油麻地站',
-    txt:'สายน้ำตาล Tuen Ma ไป Ho Man Tin แล้วเปลี่ยนเป็นสายเขียว Kwun Tong 1 ป้ายไป Yau Ma Tei<br>ออกทางออก C เดินไปวัดราว 5–7 นาที'},
-   {id:'c14', t:'16:45', e:'17:15', kind:'temple', req:true, title:'วัดเจ้าแม่ทับทิม Yau Ma Tei', place:'Tin Hau Temple, Yau Ma Tei', zh:'油麻地天后廟', map:'Tin Hau Temple Yau Ma Tei',
-    txt:'วัดเปิด 08:00–18:00 ขดธูปที่แขวนจากเพดานเป็นมุมถ่ายรูปยอดฮิต เจ้าแม่ทับทิมคุ้มครองการเดินทาง ไหว้ขอพรให้เดินทางกลับปลอดภัย',
-    warn:'วัดปิด 18:00 ควรออกจากวัดแชกงหมิวไม่เกิน 17:00'},
-   {id:'c15', t:'17:15', e:'17:30', kind:'move', title:'MTR Yau Ma Tei กลับ Tsim Sha Tsui', route:[['twl','Tsuen Wan Line']],
-    txt:'สายแดง 2 ป้าย แล้วเดินกลับโรงแรมราว 5 นาที'},
-   {id:'c19', t:'17:35', e:'19:00', kind:'rest', title:'เช็คอิน Hotel Hart พักผ่อน ซื้อของฝาก', place:'Hotel Hart, 4 Hart Avenue', map:'Hotel Hart 4 Hart Avenue Tsim Sha Tsui',
+   {id:'c15', t:'17:20', e:'17:55', kind:'move', title:'MTR Che Kung Temple กลับ East Tsim Sha Tsui', route:[['tml','Tuen Ma Line']],
+    txt:'สายน้ำตาล Tuen Ma สายเดียวไป East Tsim Sha Tsui ราว 30 นาที แล้วเดินกลับโรงแรมราว 5 นาที'},
+   {id:'c19', t:'17:55', e:'19:00', kind:'rest', title:'เช็คอิน Hotel Hart พักผ่อน ซื้อของฝาก', place:'Hotel Hart, 4 Hart Avenue', map:'Hotel Hart 4 Hart Avenue Tsim Sha Tsui',
     txt:'พักผ่อน ซื้อของฝาก'},
    {id:'c20', t:'19:00', e:'19:30', kind:'eat', req:true, title:'Cheung Hing Kee เซิงเจียนเปา', place:'Shop 6A, 48 Lock Rd, Tsim Sha Tsui', zh:'祥興記上海生煎包', map:'Cheung Hing Kee Lock Road Tsim Sha Tsui',
     txt:'เมนูดังคือซาลาเปาทอดก้นกรอบมีน้ำซุปข้างใน กล่องละราว HK$40–70 ร้านปิด 21:00'},
@@ -682,7 +682,7 @@ const DAYS = [
 const REQS = [
  {g:'ร้านที่ต้องมี', items:[['Fat J Char Siu','d13'],['HEYTEA','c21'],['Hashtag B','d9'],['Cheung Hing Kee','c20'],['One Dim Sum','d8'],['Vission Bakery','c10']]},
  {g:'ร้านที่อยากให้มี', items:[['Lan Fong Yuen','c18'],['Messina','c11']]},
- {g:'วัด', items:[['ศาลเจ้าแม่กวนอิม Repulse Bay','d16'],['วัดแชกงหมิว','c16'],['วัดเจ้าแม่ทับทิม','c14']]},
+ {g:'วัด', items:[['ศาลเจ้าแม่กวนอิม Repulse Bay','d16'],['วัดเจ้าแม่กวนอิมฮ่องฮำ','c14'],['วัดแชกงหมิว','c16']]},
  {g:'วิ่งและจุดถ่ายรูป', items:[['วิ่งเช้าวันที่ 27','d2'],['West Kowloon Art Park','d4'],['Hong Kong Cultural Centre','d7'],['Winstons Coffee','c7'],['% Arabica ริมทะเล','c7']]},
  {g:'ดิสนีย์และการกลับ', items:[['Early Entry 09:00','b5'],['ถึงสนามบินก่อน 18:00','d20']]}
 ];
